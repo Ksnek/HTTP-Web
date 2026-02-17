@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Форма</title>
+</head>
+<body>
+
+<form action="dadata.php" method="POST">
+
+<strong>Имя</strong><br>
+<input type="text" name="user_name"><br>
+
+<strong>Отчество</strong><br>
+<input type="text" name="user_second_name"><br>
+
+<strong>Фамилия</strong><br>
+<input type="text" name="user_last_name"><br>
+
+<input type="hidden" name="api_key" value="ТВОЙ_API_КЛЮЧ">
+<input type="hidden" name="secret_key" value="ТВОЙ_SECRET_КЛЮЧ">
+
+<input type="submit" value="Отправить">
+
+</form>
+
+</body>
+</html>
